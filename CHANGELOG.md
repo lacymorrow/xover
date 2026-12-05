@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.0-beta.12
+
+No changes to the app. Published so the newest CrossOver 4 pre-release is again newer than the newest CrossOver 3 release.
+
 ## 4.0.0-beta.11
 
 ### Bug Fixes
