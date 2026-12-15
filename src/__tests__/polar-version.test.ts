@@ -9,7 +9,10 @@ const fetchMock = jest.fn();
 
 jest.mock('electron', () => ({
 	BrowserWindow: { getAllWindows: () => [] },
-	net: { isOnline: () => true, fetch: (...args: unknown[]) => fetchMock(...args) },
+	net: {
+		isOnline: () => true,
+		fetch: (...args: unknown[]) => fetchMock(...args),
+	},
 }));
 jest.mock('electron-log', () => ({
 	info: jest.fn(),
