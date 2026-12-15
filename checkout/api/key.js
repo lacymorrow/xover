@@ -10,7 +10,10 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 async function polar(path) {
 	const response = await fetch(`${POLAR}${path}`, {
-		headers: { Authorization: `Bearer ${process.env.POLAR_ACCESS_TOKEN}` },
+		headers: {
+			Authorization: `Bearer ${process.env.POLAR_ACCESS_TOKEN}`,
+			'Polar-Version': '2026-10',
+		},
 	});
 	if (response.status === 404) return null;
 	if (!response.ok)

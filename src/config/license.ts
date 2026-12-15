@@ -12,6 +12,9 @@ export const DEFAULT_LICENSE_STATUS: LicenseStatus = {
 	lastValidated: 0,
 };
 
+// Without this header Polar serves its newest version, which moves every quarter.
+export const POLAR_API_VERSION = '2026-10';
+
 export const POLAR_API_URL =
 	'https://api.polar.sh/v1/customer-portal/license-keys';
 

@@ -8,6 +8,7 @@ import {
 	LICENSE_GRACE_PERIOD,
 	LicenseStatus,
 	POLAR_API_URL,
+	POLAR_API_VERSION,
 	POLAR_ORGANIZATION_ID,
 } from '../config/license';
 import { ipcChannels } from '../config/ipc-channels';
@@ -38,7 +39,10 @@ async function polarFetch<T = Record<string, unknown>>(
 	const url = `${POLAR_API_URL}/${endpoint}`;
 	const response = await net.fetch(url, {
 		method: 'POST',
-		headers: { 'Content-Type': 'application/json' },
+		headers: {
+			'Content-Type': 'application/json',
+			'Polar-Version': POLAR_API_VERSION,
+		},
 		body: JSON.stringify(body),
 	});
 
