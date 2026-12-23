@@ -396,6 +396,7 @@
   },
   "overrides": {
     "next": "16.4.6",
-    "proxy-addr": "2.0.8"
+    "proxy-addr": "2.0.8",
+    "handlebars": "^4.7.9"
   }
 }
